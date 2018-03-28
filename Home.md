@@ -6,4 +6,4 @@ https://en.wikipedia.org/wiki/Bubble_chart#/media/File:3Variable_BubbleChart.svg
 
 ## Un gráfico de área o área muestra datos gráficamente cuantitativos. Se basa en el gráfico de líneas. El área entre el eje y la línea comúnmente se enfatiza con colores, texturas y sombreados. Comúnmente, uno compara con un gráfico de área dos o más cantidades.
 
-![](https://en.wikipedia.org/wiki/Area_chart#/media/File:US_and_USSR_nuclear_stockpiles.svg)
+(https://en.wikipedia.org/wiki/Area_chart#/media/File:US_and_USSR_nuclear_stockpiles.svg)
